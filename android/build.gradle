@@ -1,0 +1,15 @@
+buildscript {
+    ext.kotlin_version = '1.9.20' // Смени я на 1.9.0
+    repositories {
+        google()
+        mavenCentral()
+    }
+
+    dependencies {
+        // Увери се, че тук версията е поне 7.4.2 или 8.1.0
+        classpath 'com.android.tools.build:gradle:8.1.0'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+        // Това е важно за Firebase:
+        classpath 'com.google.gms:google-services:4.4.0'
+    }
+}
